@@ -35,3 +35,52 @@
   --bs-primary-bg-subtle: var(--vera-blush);
   --bs-primary-focus-ring: var(--vera-olive);
 }
+
+body {
+  background-color: var(--vera-bg);
+  color: var(--vera-ink);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--vera-olive);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  top: var(--space-xs);
+  left: var(--space-xs);
+  z-index: 2000;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-pill);
+  background-color: var(--vera-ink);
+  color: var(--vera-bg);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-xs);
+  color: var(--vera-olive);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.section-text {
+  max-width: 40rem;
+  color: var(--vera-muted);
+}
