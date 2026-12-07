@@ -9,3 +9,25 @@ const savedList = document.querySelector("#savedList");
 
 const SAVED_KEY = "vera-saved";
 const THEME_KEY = "vera-theme";
+
+function readStorage(key, fallback) {
+  try {
+    const value = localStorage.getItem(key);
+    return value === null ? fallback : JSON.parse(value);
+  } catch (error) {
+    return fallback;
+  }
+}
+
+function writeStorage(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch (error) {
+  }
+}
+
+let savedIds = readStorage(SAVED_KEY, []);
+
+function formatPrice(amount) {
+  return "$" + amount.toLocaleString("en-CA");
+}
