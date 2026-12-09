@@ -114,3 +114,106 @@ function filterServices(category) {
   const status = document.querySelector("#filterStatus");
   status.textContent = "Showing " + list.length + " services";
 }
+
+function setTheme(theme) {
+  const isDark = theme === "dark";
+  document.documentElement.setAttribute("data-bs-theme", theme);
+
+  if (themeToggle) {
+    themeToggle.textContent = isDark ? "Light mode" : "Dark mode";
+    themeToggle.setAttribute("aria-pressed", isDark);
+  }
+}
+
+if (serviceGrid) {
+  renderServices(services);
+  serviceGrid.addEventListener("click", function (event) {
+    const button = event.target.closest(".save-btn");
+
+    if (button) {
+      toggleSaved(Number(button.dataset.id));
+    }
+  });
+
+  document.querySelectorAll(".filter-btn").forEach(function (button) {
+    button.addEventListener("click", function () {
+      filterServices(button.dataset.filter);
+    });
+  });
+}
+
+function toggleReadMore() {
+  const moreText = document.querySelector("#overviewMore");
+  const isOpen = readMoreBtn.getAttribute("aria-expanded") === "true";
+
+  moreText.hidden = isOpen;
+  readMoreBtn.setAttribute("aria-expanded", !isOpen);
+  readMoreBtn.textContent = isOpen ? "Read more" : "Show less";
+}
+
+if (readMoreBtn) {
+  readMoreBtn.addEventListener("click", toggleReadMore);
+}
+
+function updateCharCount() {
+  const max = messageInput.getAttribute("maxlength");
+  charCount.textContent = messageInput.value.length + " / " + max;
+}
+
+function renderSavedList() {
+  const savedServices = services.filter(function (service) {
+    return savedIds.includes(service.id);
+  });
+
+  document.querySelector("#savedTotal").textContent = savedServices.length;
+
+  if (savedServices.length === 0) {
+    savedList.innerHTML = '<li class="saved-empty">No saved services yet. Use the Save button on the home page.</li>';
+    return;
+  }
+
+  savedList.innerHTML = savedServices.map(function (service) {
+    return `<li>${service.title} <span>From ${formatPrice(service.price)}</span></li>`;
+  }).join("");
+}
+
+function handleSubmit(event) {
+  event.preventDefault();
+  const formMessage = document.querySelector("#formMessage");
+
+  if (!contactForm.checkValidity()) {
+    const firstInvalid = contactForm.querySelector(":invalid");
+    formMessage.textContent = "Please fill in every required field before sending.";
+    formMessage.className = "form-message is-error";
+    firstInvalid.focus();
+    return;
+  }
+
+  const firstName = document.querySelector("#firstName").value.trim();
+  formMessage.textContent = "Thanks, " + firstName + "! Your message is on its way. We'll reply within two business days.";
+  formMessage.className = "form-message is-success";
+  contactForm.reset();
+  updateCharCount();
+}
+
+if (contactForm) {
+  messageInput.addEventListener("input", updateCharCount);
+  contactForm.addEventListener("submit", handleSubmit);
+}
+
+if (savedList) {
+  renderSavedList();
+}
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", function () {
+    const current = document.documentElement.getAttribute("data-bs-theme");
+    const next = current === "dark" ? "light" : "dark";
+    setTheme(next);
+    writeStorage(THEME_KEY, next);
+  });
+}
+
+setTheme(readStorage(THEME_KEY, "light"));
+updateSavedCount();
+  
