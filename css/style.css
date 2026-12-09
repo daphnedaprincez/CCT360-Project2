@@ -475,6 +475,8 @@ img {
 .detail-figure img {
   display: block;
   width: 100%;
+  height: auto;
+  border: 1px solid var(--vera-border);
   border-radius: var(--radius-lg);
 }
 
