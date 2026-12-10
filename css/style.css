@@ -443,15 +443,11 @@ img {
   text-decoration: underline;
 }
 
-.detail-figure {
-  margin: var(--space-lg) 0 0;
-}
-
 .detail-figure img {
   display: block;
   width: 100%;
-  height: auto;
-  border: 1px solid var(--vera-border);
+  height: auto;                          
+  border: 1px solid var(--vera-border);  
   border-radius: var(--radius-lg);
 }
 
@@ -460,6 +456,8 @@ img {
   color: var(--vera-muted);
   font-size: 0.85rem;
 }
+
+
 
 .stat {
   height: 100%;

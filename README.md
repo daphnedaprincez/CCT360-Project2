@@ -4,7 +4,7 @@ An interactive, responsive 3-page website for **VERA Communications**, a fiction
 communications studio. This project extends my Project 1 case study site (**Option A**) using
 **Bootstrap 6** and **vanilla JavaScript**, based on my Figma blueprint.
 
-- **Live site:** 
+- **Live site:** https://daphnedaprincez.github.io/CCT360-Project2/
 - **Repository:** https://github.com/daphnedaprincez/CCT360-Project2.git
 
 ---
@@ -82,7 +82,7 @@ The service cards are not hard-coded in the HTML. `js/main.js` builds them from 
 - Colours and spacing are stored as CSS variables in `css/style.css`, matching my Figma file.
 - Bootstrap's primary colour tokens (`--bs-primary-*`) are overridden to use the VERA palette.
 - Responsive layout was checked at **390px**, **768px** and **1200px** with no sideways scrolling.
-- Figma blueprint: 
+- Figma blueprint: https://www.figma.com/design/3be4nTTl9Pwbf7z6fFmoDu/CCT360-Project?node-id=32-2&t=nrfVPW1i9QUDWoy2-1
 
 ## Accessibility
 
