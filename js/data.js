@@ -3,8 +3,8 @@ const services = [
     id: 1,
     title: "Brand Positioning",
     category: "Strategy",
-    description: "Define what makes your brand matter, with research and a clear direction.",
-    image: "images/02-challenge.png",
+    description: "Define what makes your brand matter, with research and direction.",
+    image: "asset/02-challenge.png",
     alt: "Slide listing the main challenges found in the school project",
     price: 2400,
     tagline: "Clarity."
@@ -14,7 +14,7 @@ const services = [
     title: "Audience Research",
     category: "Strategy",
     description: "Interviews, surveys and personas that reveal who you are talking to.",
-    image: "images/03-research.png",
+    image: "asset/03-research.png",
     alt: "Research methods and key findings from interviews and a survey",
     price: 1800,
     tagline: "Insight."
@@ -24,7 +24,7 @@ const services = [
     title: "Visual Identity System",
     category: "Identity",
     description: "Logo, colour, type and guidelines that make your brand recognisable.",
-    image: "images/06-design-system.png",
+    image: "asset/06-design-system.png",
     alt: "Design system with colour swatches, typefaces and icons",
     price: 3500,
     tagline: "Character."
@@ -34,8 +34,8 @@ const services = [
     title: "Tone of Voice",
     category: "Identity",
     description: "Words that sound like you, from taglines to website copy.",
-    image: "images/04-personas.png",
-    alt: "Persona cards for students, teachers and parents",
+    image: "asset/04-personas.png",
+    alt: "Persona cards for a student and a teacher",
     price: 1500,
     tagline: "Voice."
   },
@@ -44,7 +44,7 @@ const services = [
     title: "Campaign Concepts",
     category: "Campaign",
     description: "Big ideas and launch-ready creative for social, print and events.",
-    image: "images/00-cover.png",
+    image: "asset/00-cover.png",
     alt: "Cover slide of the digital campus case study with a campus photo",
     price: 2800,
     tagline: "Spark."
@@ -54,7 +54,7 @@ const services = [
     title: "Content Production",
     category: "Campaign",
     description: "Photo, short video and social templates your team can reuse.",
-    image: "images/07-key-features.png",
+    image: "asset/07-key-features.png",
     alt: "Key features of the platform shown as icons with short labels",
     price: 1200,
     tagline: "Story."
@@ -64,7 +64,7 @@ const services = [
     title: "Website Design",
     category: "Digital",
     description: "Responsive, accessible websites designed around your goals.",
-    image: "images/05-solution.png",
+    image: "asset/05-solution.png",
     alt: "School website shown on a desktop screen and a phone",
     price: 4200,
     tagline: "Connection."
@@ -74,7 +74,7 @@ const services = [
     title: "UI/UX Design",
     category: "Digital",
     description: "Research, wireframes and prototypes for apps and digital products.",
-    image: "images/08-portal-design.png",
+    image: "asset/08-portal-design.png",
     alt: "Student and teacher dashboard screens from the school portal",
     price: 3000,
     tagline: "Flow."

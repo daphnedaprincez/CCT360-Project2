@@ -31,22 +31,19 @@ let savedIds = readStorage(SAVED_KEY, []);
 function formatPrice(amount) {
   return "$" + amount.toLocaleString("en-CA");
 }
+
 function createCard(service) {
-  const number = String(service.id).padStart(2, "0");
   const accent = "accent-" + service.category.toLowerCase();
 
   return `
     <div class="col-12 md:col-6 lg:col-3">
       <article class="card service-card h-100">
         <div class="service-visual ${accent}">
-          <img class="service-img" src="${service.image}" alt="${service.alt}" loading="lazy">
-          <span class="service-number">${number}</span>
           <span class="service-tagline">${service.tagline}</span>
         </div>
         <div class="card-body service-body">
           <p class="service-category">${service.category}</p>
           <h3 class="service-title">${service.title}</h3>
-          <p class="service-text">${service.description}</p>
           <p class="service-price">From ${formatPrice(service.price)} <span>CAD · starting rate</span></p>
           <div class="service-actions">
             <a class="btn-solid theme-primary btn-sm" href="detail.html">

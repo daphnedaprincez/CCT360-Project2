@@ -328,37 +328,17 @@ img {
 }
 
 .service-visual {
-  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 8rem;
   margin: 0.75rem 0.75rem 0;
-  padding: 0.75rem 0.75rem 2.75rem;
+  padding: 1rem;
   border-radius: var(--radius-md);
   color: var(--vera-on-accent);
 }
 
-.service-img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  border-radius: 10px;
-}
-
-.service-number {
-  position: absolute;
-  top: 1.25rem;
-  right: 1.25rem;
-  padding: 0.1rem 0.5rem;
-  border-radius: var(--radius-pill);
-  background-color: #ffffff;
-  font-size: 0.7rem;
-  font-weight: 700;
-}
-
 .service-tagline {
-  position: absolute;
-  bottom: 0.6rem;
-  left: 0.9rem;
-  font-size: 1.35rem;
+  font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.03em;
 }
@@ -382,11 +362,6 @@ img {
   margin-bottom: var(--space-xs);
   font-size: 1.2rem;
   letter-spacing: -0.01em;
-}
-
-.service-text {
-  color: var(--vera-muted);
-  font-size: 0.9rem;
 }
 
 .service-price {
@@ -527,6 +502,20 @@ img {
 
 .faq .accordion-body {
   color: var(--vera-muted);
+}
+
+.faq-section {
+  padding-block: var(--space-lg) var(--space-xl);
+  border-top: 1px solid var(--vera-border);
+}
+
+.faq-section h2 {
+  margin-bottom: var(--space-sm);
+  font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+}
+
+.faq-section .section-text {
+  margin-bottom: var(--space-md);
 }
 
 .side-card {
